@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: dc6923398983caa40a9a2e38d822abdb
+AssetOrigin:
+  serializedVersion: 1
+  productId: 266447
+  packageName: UTAGE4 for Unity Text Adventure Game Engine Version4
+  packageVersion: 4.3.1
+  assetPath: Assets/Utage/Scripts/ADV/Command/Wait/AdvCommandStopEffect.cs
+  uploadId: 1040286
